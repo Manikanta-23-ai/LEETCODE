@@ -110,3 +110,15 @@ Open source for educational purposes
 
 ## Acknowledgments
 Built for learning and interview preparation. Happy coding!
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
