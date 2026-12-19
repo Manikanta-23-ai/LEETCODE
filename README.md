@@ -137,6 +137,7 @@ Built for learning and interview preparation. Happy coding!
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0242-valid-anagram) |
 ## Math
 |  |
