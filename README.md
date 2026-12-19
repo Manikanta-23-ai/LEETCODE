@@ -118,6 +118,7 @@ Built for learning and interview preparation. Happy coding!
 | ------- |
 | [0001-two-sum](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -144,9 +145,14 @@ Built for learning and interview preparation. Happy coding!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0070-climbing-stairs) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
