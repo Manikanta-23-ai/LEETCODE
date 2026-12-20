@@ -122,6 +122,7 @@ Built for learning and interview preparation. Happy coding!
 | [0152-maximum-product-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0217-contains-duplicate) |
+| [1207-unique-number-of-occurrences](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 ## Hash Table
 |  |
 | ------- |
@@ -129,6 +130,7 @@ Built for learning and interview preparation. Happy coding!
 | [0049-group-anagrams](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0242-valid-anagram) |
+| [1207-unique-number-of-occurrences](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 ## Sorting
 |  |
 | ------- |
