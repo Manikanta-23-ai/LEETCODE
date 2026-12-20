@@ -120,6 +120,7 @@ Built for learning and interview preparation. Happy coding!
 | [0049-group-anagrams](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -150,6 +151,7 @@ Built for learning and interview preparation. Happy coding!
 | [0053-maximum-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0198-house-robber) |
 ## Memoization
 |  |
 | ------- |
