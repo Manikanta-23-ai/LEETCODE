@@ -146,11 +146,13 @@ Built for learning and interview preparation. Happy coding!
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0070-climbing-stairs) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0198-house-robber) |
@@ -162,4 +164,8 @@ Built for learning and interview preparation. Happy coding!
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0053-maximum-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Manikanta-23-ai/LEETCODE/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
